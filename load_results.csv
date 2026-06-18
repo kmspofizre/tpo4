@@ -1,0 +1,4 @@
+configuration,price_usd,samples,success_rate_pct,server_load_rps,server_avg_ms,server_max_ms,jmeter_avg_ms,jmeter_max_ms,meets_490_ms
+1,1400,219,100.00,8.85,982,1300,1135.1,1568,no
+2,1800,216,100.00,8.80,781,1300,897.0,1521,no
+3,2700,215,100.00,8.80,581,1300,675.4,1230,no
